@@ -56,6 +56,16 @@ serve(async (req) => {
         }
       }
 
+      // Ensure admin password matches current credentials
+      const { data: updatedUser, error: updateError } = await supabase.auth.admin.updateUserById(adminUser!.id, {
+        password: ADMIN_PASSWORD,
+      });
+
+      if (updateError) {
+        console.error('Error updating admin password:', updateError);
+        // Continue even if update fails; sign-in will validate
+      }
+
       // Sign in the admin user and return session
       const { data: signInData, error: signInError } = await supabase.auth.signInWithPassword({
         email: 'admin@rapidassist.hub',
