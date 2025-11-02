@@ -17,8 +17,8 @@ serve(async (req) => {
     console.log('Admin verification attempt for username:', username);
 
     // Hardcoded admin credentials (secure backend check)
-    const ADMIN_USERNAME = 'Dharani';
-    const ADMIN_PASSWORD = '123456';
+    const ADMIN_USERNAME = 'DHARANI';
+    const ADMIN_PASSWORD = 'dharani';
 
     if (username === ADMIN_USERNAME && password === ADMIN_PASSWORD) {
       // Create a Supabase client
