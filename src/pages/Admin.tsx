@@ -148,7 +148,7 @@ const Admin = () => {
             </div>
             <div>
               <h1 className="text-xl font-bold text-foreground">Admin Dashboard</h1>
-              <p className="text-xs text-muted-foreground">Emergency Response Center</p>
+              <p className="text-xs text-muted-foreground">Public Complain Management</p>
             </div>
           </div>
           <Button onClick={handleSignOut} variant="outline" size="sm">

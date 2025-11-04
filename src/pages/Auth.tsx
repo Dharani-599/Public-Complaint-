@@ -35,10 +35,10 @@ const Auth = () => {
             <div className="h-12 w-12 rounded-full bg-primary/20 flex items-center justify-center">
               <AlertTriangle className="h-6 w-6 text-primary" />
             </div>
-            <h1 className="text-3xl font-bold text-foreground">Rapid Assist Hub</h1>
+            <h1 className="text-3xl font-bold text-foreground">Public Complain</h1>
           </div>
           <p className="text-muted-foreground">
-            Real-time emergency reporting and response system
+            Report and track public complaints
           </p>
         </div>
         <AuthForm onSuccess={() => navigate("/dashboard")} />

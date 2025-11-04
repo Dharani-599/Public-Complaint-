@@ -50,8 +50,8 @@ const Dashboard = () => {
               <AlertTriangle className="h-5 w-5 text-primary" />
             </div>
             <div>
-              <h1 className="text-xl font-bold text-foreground">Rapid Assist Hub</h1>
-              <p className="text-xs text-muted-foreground">Emergency Reporting</p>
+              <h1 className="text-xl font-bold text-foreground">Public Complain</h1>
+              <p className="text-xs text-muted-foreground">Public Reporting</p>
             </div>
           </div>
           <Button onClick={handleSignOut} variant="outline" size="sm">

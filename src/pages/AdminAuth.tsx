@@ -38,7 +38,7 @@ const AdminAuth = () => {
             <h1 className="text-3xl font-bold text-foreground">Admin Portal</h1>
           </div>
           <p className="text-muted-foreground">
-            Emergency response command center
+            Public Complaint Management System
           </p>
         </div>
         <AdminLoginForm onSuccess={() => navigate("/admin")} />

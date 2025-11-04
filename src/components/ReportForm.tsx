@@ -52,7 +52,7 @@ export const ReportForm = ({ location, onLocationSelect }: ReportFormProps) => {
 
       if (error) throw error;
 
-      toast.success("Emergency report submitted successfully!");
+      toast.success("Your Complain has been submitted successfully!");
       
       // Reset form
       setType("");
@@ -71,26 +71,26 @@ export const ReportForm = ({ location, onLocationSelect }: ReportFormProps) => {
       <CardHeader>
         <div className="flex items-center gap-2">
           <AlertCircle className="h-6 w-6 text-primary" />
-          <CardTitle className="text-xl font-bold">Report Emergency</CardTitle>
+          <CardTitle className="text-xl font-bold">Complain Managenment</CardTitle>
         </div>
         <CardDescription>
-          Provide details about the emergency situation
+          Provide details about the Complain
         </CardDescription>
       </CardHeader>
       <CardContent>
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="space-y-2">
-            <Label htmlFor="type">Emergency Type *</Label>
+            <Label htmlFor="type">Select Complain Category *</Label>
             <Select value={type} onValueChange={setType} required>
               <SelectTrigger className="bg-background">
-                <SelectValue placeholder="Select emergency type" />
+                <SelectValue placeholder="Select Complain Category" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="Fire">Fire</SelectItem>
-                <SelectItem value="Medical">Medical Emergency</SelectItem>
-                <SelectItem value="Accident">Accident</SelectItem>
-                <SelectItem value="Crime">Crime</SelectItem>
-                <SelectItem value="Natural Disaster">Natural Disaster</SelectItem>
+                <SelectItem value="Street Light">Street Light</SelectItem>
+                <SelectItem value="Water">Water Supply</SelectItem>
+                <SelectItem value="Electricity">Electricity</SelectItem>
+                <SelectItem value="Transport">Transport</SelectItem>
+                <SelectItem value="Road">Road Rupture</SelectItem>
                 <SelectItem value="Other">Other</SelectItem>
               </SelectContent>
             </Select>
@@ -103,7 +103,7 @@ export const ReportForm = ({ location, onLocationSelect }: ReportFormProps) => {
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               required
-              placeholder="Describe the emergency situation..."
+              placeholder="Describe your Complaint in Detail..."
               className="bg-background min-h-[100px]"
             />
           </div>
@@ -154,7 +154,7 @@ export const ReportForm = ({ location, onLocationSelect }: ReportFormProps) => {
             className="w-full font-semibold bg-primary hover:bg-primary/90" 
             disabled={loading || !location}
           >
-            {loading ? "Submitting..." : "Submit Emergency Report"}
+            {loading ? "Submitting..." : "Submit Complaint Report"}
           </Button>
         </form>
       </CardContent>
